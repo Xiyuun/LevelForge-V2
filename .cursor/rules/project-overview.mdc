@@ -4,5 +4,7 @@ alwaysApply: true
 ---
 # LevelForge
 跨玩法关卡质检与生产工具，技术栈及启动方式尚未建立。
-先读 AGENTS.md、docs/STATUS.md、decisions/README.md 和 docs/agent/LEARNED.md。
+先读 AGENTS.md、docs/agent/OVERVIEW.md、docs/STATUS.md、decisions/README.md 和 docs/agent/LEARNED.md。
+每轮讨论维护 docs/discussions/README.md 和对应专题，已确认结论同步需求、场景和风险。
+只有用户明确要求推送时才推送当次提交。历史问答中的授权不延续。
 本机资料见 docs/agent/memory.local.md。旧工程只读，区分提议和已批准决定。
