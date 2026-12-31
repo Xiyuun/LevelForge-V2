@@ -1,0 +1,8 @@
+---
+description: LevelForge 项目上下文
+alwaysApply: true
+---
+# LevelForge
+跨玩法关卡质检与生产工具，技术栈及启动方式尚未建立。
+先读 AGENTS.md、docs/STATUS.md、decisions/README.md 和 docs/agent/LEARNED.md。
+本机资料见 docs/agent/memory.local.md。旧工程只读，区分提议和已批准决定。
